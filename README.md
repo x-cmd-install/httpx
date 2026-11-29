@@ -47,22 +47,32 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,865 · **Forks**: 1,981 · **Open issues**: 925 · **Contributors**: 235
+- **Stars**: 15,881 · **Forks**: 2,007 · **Open issues**: 925 · **Contributors**: 234
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 1301 · **Open PRs**: 104 · **Closed issues**: 862 · **Open issues**: 63 · **Commits**: 1529
+- **Releases**: 52 · **Merged PRs**: 1301 · **Open PRs**: 105 · **Closed issues**: 862 · **Open issues**: 63 · **Commits**: 1529
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 6 | 31 | 0 | 0 | 6 |
-| last60d | 2026-09-29 | 1 | 6 | 31 | 0 | 0 | 6 |
-| 90d | 2026-08-30 | 1 | 6 | 31 | 0 | 0 | 6 |
-| last180d | 2026-06-01 | 1 | 6 | 31 | 0 | 0 | 6 |
-| 360d | 2025-12-03 | 1 | 8 | 63 | 1 | 3 | 9 |
-| last720d | 2024-12-08 | 1 | 36 | 88 | 25 | 24 | 30 |
+| 30d | 2026-10-30 | 1 | 6 | 32 | 0 | 0 | 6 |
+| last60d | 2026-09-30 | 1 | 6 | 32 | 0 | 0 | 6 |
+| 90d | 2026-08-31 | 1 | 6 | 32 | 0 | 0 | 6 |
+| last180d | 2026-06-02 | 1 | 6 | 32 | 0 | 0 | 6 |
+| 360d | 2025-12-04 | 1 | 8 | 63 | 1 | 3 | 9 |
+| last720d | 2024-12-09 | 1 | 36 | 89 | 25 | 24 | 30 |
+
+## Distribution status
+
+Reported by **22** distros on [repology.org](https://repology.org/project/httpx). **9** are ✅ on the latest upstream release, **11** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.12.0` | ✅ latest |
+| Nix unstable | `1.12.0` | ✅ latest |
+| Alpine edge | `1.12.0` | ✅ latest |
 
 ## Improve this data
 
@@ -73,4 +83,4 @@ Install metadata for httpx lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:35:18Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:09:05Z._

@@ -26,7 +26,7 @@ Total: **24,094** lines of code across **73** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.5 / 10**
+Overall score: **5.6 / 10**
 
 Lowest-scoring checks:
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,881 · **Forks**: 2,007 · **Open issues**: 925 · **Contributors**: 234
+- **Stars**: 15,893 · **Forks**: 2,015 · **Open issues**: 925 · **Contributors**: 234
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 1301 · **Open PRs**: 105 · **Closed issues**: 862 · **Open issues**: 63 · **Commits**: 1529
+- **Releases**: 52 · **Merged PRs**: 1301 · **Open PRs**: 107 · **Closed issues**: 862 · **Open issues**: 63 · **Commits**: 1529
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 6 | 32 | 0 | 0 | 6 |
-| last60d | 2026-09-30 | 1 | 6 | 32 | 0 | 0 | 6 |
-| 90d | 2026-08-31 | 1 | 6 | 32 | 0 | 0 | 6 |
-| last180d | 2026-06-02 | 1 | 6 | 32 | 0 | 0 | 6 |
-| 360d | 2025-12-04 | 1 | 8 | 63 | 1 | 3 | 9 |
-| last720d | 2024-12-09 | 1 | 36 | 89 | 25 | 24 | 30 |
+| 30d | 2026-10-31 | 1 | 6 | 34 | 0 | 0 | 6 |
+| last60d | 2026-10-01 | 1 | 6 | 34 | 0 | 0 | 6 |
+| 90d | 2026-09-01 | 1 | 6 | 34 | 0 | 0 | 6 |
+| last180d | 2026-06-03 | 1 | 6 | 34 | 0 | 0 | 6 |
+| 360d | 2025-12-05 | 1 | 8 | 65 | 1 | 3 | 7 |
+| last720d | 2024-12-10 | 1 | 35 | 91 | 25 | 24 | 30 |
 
 ## Distribution status
 
@@ -83,4 +83,4 @@ Install metadata for httpx lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:09:05Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:05:04Z._

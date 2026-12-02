@@ -7,7 +7,7 @@ about:
   latestVersion: "0.29.0"
   latestRelease: "0.29.0"
   latestPrerelease: "1.0.0.beta0"
-  collectedAt: 2026-12-01T15:52:18Z
+  collectedAt: 2026-12-02T23:24:39Z
 timeline:
   created: 2019-04-04
   lastCommit: 2026-11-26
@@ -15,9 +15,9 @@ timeline:
   lastRelease: 2026-11-26
   lastPrerelease: 2021-09-14
 popularity:
-  star: 15909
-  watcher: 181
-  fork: 2020
+  star: 15926
+  watcher: 186
+  fork: 2022
   release: 52
   contributor: 234
   pullRequest: 1850
@@ -28,7 +28,7 @@ language:
 totalBytes: 572852
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 1
     mergedPR: 6
     openPR: 35
@@ -36,7 +36,7 @@ recent:
     openIssue: 0
     commit: 6
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 1
     mergedPR: 6
     openPR: 35
@@ -44,7 +44,7 @@ recent:
     openIssue: 0
     commit: 6
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 1
     mergedPR: 6
     openPR: 35
@@ -52,7 +52,7 @@ recent:
     openIssue: 0
     commit: 6
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 1
     mergedPR: 6
     openPR: 35
@@ -60,7 +60,7 @@ recent:
     openIssue: 0
     commit: 6
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 1
     mergedPR: 8
     openPR: 66
@@ -68,7 +68,7 @@ recent:
     openIssue: 3
     commit: 7
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 1
     mergedPR: 35
     openPR: 92
@@ -84,7 +84,7 @@ total:
   commit: 1529
 ---
 path: /home/runner/.x-repo/github.com/encode/httpx
-collectedAt: 2026-12-01T15:52:19Z
+collectedAt: 2026-12-02T23:24:40Z
 loc:
   Python:
     code: 14025

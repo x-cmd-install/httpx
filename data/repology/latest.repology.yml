@@ -1,48 +1,3 @@
-- repo: homebrew
-  srcname: httpx
-  visiblename: httpx
-  version: 1.12.0
-  origversion: null
-  status: newest
-  summary: Fast and multi-purpose HTTP toolkit
-- repo: homebrew
-  srcname: httpx
-  visiblename: httpx
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Fast and multi-purpose HTTP toolkit
-- repo: gentoo_ovl_pentoo
-  srcname: net-analyzer/httpx
-  visiblename: net-analyzer/httpx
-  version: 1.12.0
-  origversion: null
-  status: newest
-  maintainers:
-    - unknown@pentoo.ch
-  categories:
-    - net-analyzer
-- repo: nix_stable_25_05
-  srcname: httpx
-  visiblename: httpx
-  version: 1.7.0
-  origversion: null
-  status: outdated
-  summary: Fast and multi-purpose HTTP toolkit
-  maintainers:
-    - mail@fabian-affolter.ch
-  licenses:
-    - MIT
-- repo: gentoo_ovl_pentoo
-  srcname: net-analyzer/httpx
-  visiblename: net-analyzer/httpx
-  version: 1.11.0
-  origversion: null
-  status: legacy
-  maintainers:
-    - unknown@pentoo.ch
-  categories:
-    - net-analyzer
 - repo: nix_stable_25_11
   srcname: httpx
   visiblename: httpx
@@ -52,44 +7,6 @@
   summary: Fast and multi-purpose HTTP toolkit
   maintainers:
     - mail@fabian-affolter.ch
-  licenses:
-    - MIT
-- repo: alpine_edge
-  subrepo: testing
-  srcname: httpx
-  binname: httpx
-  visiblename: httpx
-  version: 1.12.0
-  origversion: 1.12.0-r1
-  status: newest
-  summary: A fast and multi-purpose HTTP toolkit that allows running multiple probes.
-  maintainers:
-    - spameier+alpine@proton.me
-  licenses:
-    - MIT
-- repo: alpine_edge
-  subrepo: testing
-  srcname: httpx
-  binname: httpx-doc
-  visiblename: httpx-doc
-  version: 1.12.0
-  origversion: 1.12.0-r1
-  status: newest
-  summary: A fast and multi-purpose HTTP toolkit that allows running multiple probes. (documentation)
-  maintainers:
-    - spameier+alpine@proton.me
-  licenses:
-    - MIT
-- repo: aur
-  srcname: httpx
-  binname: httpx
-  visiblename: httpx
-  version: 1.12.0
-  origversion: 1.12.0-1
-  status: newest
-  summary: A fast and multi-purpose HTTP toolkit allow to run multiple probers using retryablehttp library
-  maintainers:
-    - imlonghao@aur
   licenses:
     - MIT
 - repo: aur
@@ -104,22 +21,50 @@
     - yigits@aur
   licenses:
     - MIT
-- repo: blackarch
+- repo: alpine_edge
+  subrepo: testing
   srcname: httpx
-  binname: httpx-debug
-  visiblename: httpx-debug
-  version: v1.11.0.r140.g200e6ff
-  origversion: 1:v1.11.0.r140.g200e6ff-1
+  binname: httpx
+  visiblename: httpx
+  version: 1.12.0
+  origversion: 1.12.0-r1
   status: outdated
-  summary: Detached debugging symbols for httpx
+  summary: A fast and multi-purpose HTTP toolkit that allows running multiple probes.
+  maintainers:
+    - spameier+alpine@proton.me
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: testing
+  srcname: httpx
+  binname: httpx-doc
+  visiblename: httpx-doc
+  version: 1.12.0
+  origversion: 1.12.0-r1
+  status: outdated
+  summary: A fast and multi-purpose HTTP toolkit that allows running multiple probes. (documentation)
+  maintainers:
+    - spameier+alpine@proton.me
+  licenses:
+    - MIT
+- repo: aur
+  srcname: httpx
+  binname: httpx
+  visiblename: httpx
+  version: 1.13.1
+  origversion: 1.13.1-1
+  status: newest
+  summary: A fast and multi-purpose HTTP toolkit allow to run multiple probers using retryablehttp library
+  maintainers:
+    - imlonghao@aur
   licenses:
     - MIT
 - repo: blackarch
   srcname: httpx
   binname: httpx
   visiblename: httpx
-  version: v1.11.0.r140.g200e6ff
-  origversion: 1:v1.11.0.r140.g200e6ff-1
+  version: v1.11.0.r200.g06b3752
+  origversion: 1:v1.11.0.r200.g06b3752-1
   status: outdated
   summary: A fast and multi-purpose HTTP toolkit allow to run multiple probers using retryablehttp library.
   licenses:
@@ -129,13 +74,47 @@
   binname: httpx
   visiblename: www/httpx
   version: 1.6.10
-  origversion: 1.6.10_16
+  origversion: 1.6.10_17
   status: outdated
   summary: Multi-purpose HTTP toolkit
   maintainers:
     - dutra@freebsd.org
   categories:
     - www
+- repo: gentoo_ovl_pentoo
+  srcname: net-analyzer/httpx
+  visiblename: net-analyzer/httpx
+  version: 1.12.0
+  origversion: null
+  status: outdated
+  maintainers:
+    - unknown@pentoo.ch
+  categories:
+    - net-analyzer
+- repo: gentoo_ovl_pentoo
+  srcname: net-analyzer/httpx
+  visiblename: net-analyzer/httpx
+  version: 1.11.0
+  origversion: null
+  status: legacy
+  maintainers:
+    - unknown@pentoo.ch
+  categories:
+    - net-analyzer
+- repo: homebrew
+  srcname: httpx
+  visiblename: httpx
+  version: 1.13.1
+  origversion: null
+  status: newest
+  summary: Fast and multi-purpose HTTP toolkit
+- repo: homebrew
+  srcname: httpx
+  visiblename: httpx
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Fast and multi-purpose HTTP toolkit
 - repo: nix_stable_24_05
   srcname: httpx
   visiblename: httpx
@@ -158,6 +137,17 @@
     - mail@fabian-affolter.ch
   licenses:
     - MIT
+- repo: nix_stable_25_05
+  srcname: httpx
+  visiblename: httpx
+  version: 1.7.0
+  origversion: null
+  status: outdated
+  summary: Fast and multi-purpose HTTP toolkit
+  maintainers:
+    - mail@fabian-affolter.ch
+  licenses:
+    - MIT
 - repo: nix_stable_26_05
   srcname: httpx
   visiblename: httpx
@@ -169,12 +159,23 @@
     - mail@fabian-affolter.ch
   licenses:
     - MIT
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: httpx
   visiblename: httpx
   version: 1.12.0
   origversion: null
-  status: newest
+  status: outdated
+  summary: Fast and multi-purpose HTTP toolkit
+  maintainers:
+    - mail@fabian-affolter.ch
+  licenses:
+    - MIT
+- repo: nix_unstable
+  srcname: httpx
+  visiblename: httpx
+  version: 1.13.0
+  origversion: null
+  status: outdated
   summary: Fast and multi-purpose HTTP toolkit
   maintainers:
     - mail@fabian-affolter.ch
@@ -208,19 +209,19 @@
   srcname: security/httpx
   binname: httpx
   visiblename: security/httpx
-  version: 1.12.0
-  origversion: 1.12.0nb3
+  version: 1.13.1
+  origversion: 1.13.1nb1
   status: newest
   summary: HTTP toolkit that allows running multiple probes
   maintainers:
-    - leot@netbsd.org
+    - drixter@e-utp.net
   categories:
     - security
 - repo: stalix
   srcname: bin/httpx
   binname: bin/httpx
   visiblename: bin/httpx
-  version: 1.12.0
+  version: 1.13.1
   origversion: null
   status: newest
   maintainers:
@@ -231,7 +232,7 @@
   srcname: bin/httpx
   binname: bin/httpx
   visiblename: bin/httpx
-  version: 1.12.0
+  version: 1.13.1
   origversion: null
   status: newest
   maintainers:

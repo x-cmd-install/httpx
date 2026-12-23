@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 16,106 · **Forks**: 1,674 · **Open issues**: 929 · **Contributors**: 234
+- **Stars**: 16,133 · **Forks**: 1,682 · **Open issues**: 931 · **Contributors**: 234
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 1301 · **Open PRs**: 173 · **Closed issues**: 862 · **Open issues**: 67 · **Commits**: 1529
+- **Releases**: 52 · **Merged PRs**: 1301 · **Open PRs**: 180 · **Closed issues**: 862 · **Open issues**: 69 · **Commits**: 1529
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 2 | 84 | 0 | 4 | 0 |
-| last60d | 2026-10-23 | 1 | 6 | 100 | 0 | 4 | 6 |
-| 90d | 2026-09-23 | 1 | 6 | 100 | 0 | 4 | 6 |
-| last180d | 2026-06-25 | 1 | 6 | 100 | 0 | 4 | 6 |
-| 360d | 2025-12-27 | 1 | 7 | 121 | 1 | 5 | 7 |
-| last720d | 2025-01-01 | 1 | 34 | 157 | 22 | 28 | 29 |
+| 30d | 2026-11-23 | 1 | 2 | 88 | 0 | 6 | 0 |
+| last60d | 2026-10-24 | 1 | 6 | 107 | 0 | 6 | 6 |
+| 90d | 2026-09-24 | 1 | 6 | 107 | 0 | 6 | 6 |
+| last180d | 2026-06-26 | 1 | 6 | 107 | 0 | 6 | 6 |
+| 360d | 2025-12-28 | 1 | 7 | 128 | 1 | 7 | 7 |
+| last720d | 2025-01-02 | 1 | 34 | 164 | 22 | 30 | 29 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for httpx lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:32:47Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:48:33Z._

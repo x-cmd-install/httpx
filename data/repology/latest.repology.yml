@@ -1,14 +1,14 @@
-- repo: stalix_dev
-  srcname: bin/httpx
-  binname: bin/httpx
-  visiblename: bin/httpx
-  version: 1.13.1
+- repo: nix_stable_24_11
+  srcname: httpx
+  visiblename: httpx
+  version: 1.6.9
   origversion: null
-  status: newest
+  status: outdated
+  summary: Fast and multi-purpose HTTP toolkit
   maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
+    - mail@fabian-affolter.ch
+  licenses:
+    - MIT
 - repo: alpine_edge
   subrepo: testing
   srcname: httpx
@@ -126,17 +126,6 @@
     - mail@fabian-affolter.ch
   licenses:
     - MIT
-- repo: nix_stable_24_11
-  srcname: httpx
-  visiblename: httpx
-  version: 1.6.9
-  origversion: null
-  status: outdated
-  summary: Fast and multi-purpose HTTP toolkit
-  maintainers:
-    - mail@fabian-affolter.ch
-  licenses:
-    - MIT
 - repo: nix_stable_25_05
   srcname: httpx
   visiblename: httpx
@@ -239,3 +228,38 @@
     - anton@samokhvalov.xyz
   categories:
     - bin
+- repo: stalix_dev
+  srcname: bin/httpx
+  binname: bin/httpx
+  visiblename: bin/httpx
+  version: 1.13.1
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
+- repo: vaur
+  srcname: httpx
+  binname: httpx
+  visiblename: httpx
+  version: 1.13.1
+  origversion: 1.13.1-1
+  status: newest
+  summary: A fast and multi-purpose HTTP toolkit allow to run multiple probers using retryablehttp library
+  maintainers:
+    - imlonghao@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: httpx-bin
+  binname: httpx-bin
+  visiblename: httpx-bin
+  version: 1.13.1
+  origversion: 1.13.1-1
+  status: newest
+  summary: Fast and multi-purpose HTTP toolkit
+  maintainers:
+    - yigits@aur
+  licenses:
+    - MIT

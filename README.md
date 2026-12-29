@@ -47,32 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 16,206 · **Forks**: 1,695 · **Open issues**: 934 · **Contributors**: 234
+- **Stars**: 16,220 · **Forks**: 1,697 · **Open issues**: 0 · **Contributors**: 234
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 1301 · **Open PRs**: 195 · **Closed issues**: 862 · **Open issues**: 72 · **Commits**: 1529
+- **Releases**: 52 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 1529
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 91 | 0 | 9 | 0 |
-| last60d | 2026-10-29 | 1 | 6 | 122 | 0 | 9 | 6 |
-| 90d | 2026-09-29 | 1 | 6 | 122 | 0 | 9 | 6 |
-| last180d | 2026-07-01 | 1 | 6 | 122 | 0 | 9 | 6 |
-| 360d | 2026-01-02 | 1 | 7 | 143 | 1 | 10 | 7 |
-| last720d | 2025-01-07 | 1 | 34 | 179 | 22 | 33 | 29 |
-
-## Distribution status
-
-Reported by **24** distros on [repology.org](https://repology.org/project/httpx). **11** are ✅ on the latest upstream release, **11** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.13.1` | ✅ latest |
-| Nix unstable | `1.13.1` | ✅ latest |
-| Alpine edge | `1.13.1` | ✅ latest |
+| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-30 | 1 | 0 | 0 | 0 | 0 | 6 |
+| 90d | 2026-09-30 | 1 | 0 | 0 | 0 | 0 | 6 |
+| last180d | 2026-07-02 | 1 | 0 | 0 | 0 | 0 | 6 |
+| 360d | 2026-01-03 | 1 | 0 | 0 | 0 | 0 | 7 |
+| last720d | 2025-01-08 | 1 | 0 | 0 | 0 | 0 | 29 |
 
 ## Improve this data
 
@@ -83,4 +73,4 @@ Install metadata for httpx lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T05:58:16Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:01:35Z._
